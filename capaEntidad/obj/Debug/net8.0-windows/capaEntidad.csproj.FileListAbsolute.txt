@@ -1,0 +1,11 @@
+C:\Users\ronal\source\repos\Udemy_CS\capaEntidad\bin\Debug\net8.0-windows\capaEntidad.deps.json
+C:\Users\ronal\source\repos\Udemy_CS\capaEntidad\bin\Debug\net8.0-windows\capaEntidad.dll
+C:\Users\ronal\source\repos\Udemy_CS\capaEntidad\bin\Debug\net8.0-windows\capaEntidad.pdb
+C:\Users\ronal\source\repos\Udemy_CS\capaEntidad\obj\Debug\net8.0-windows\capaEntidad.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ronal\source\repos\Udemy_CS\capaEntidad\obj\Debug\net8.0-windows\capaEntidad.AssemblyInfoInputs.cache
+C:\Users\ronal\source\repos\Udemy_CS\capaEntidad\obj\Debug\net8.0-windows\capaEntidad.AssemblyInfo.cs
+C:\Users\ronal\source\repos\Udemy_CS\capaEntidad\obj\Debug\net8.0-windows\capaEntidad.csproj.CoreCompileInputs.cache
+C:\Users\ronal\source\repos\Udemy_CS\capaEntidad\obj\Debug\net8.0-windows\capaEntidad.dll
+C:\Users\ronal\source\repos\Udemy_CS\capaEntidad\obj\Debug\net8.0-windows\refint\capaEntidad.dll
+C:\Users\ronal\source\repos\Udemy_CS\capaEntidad\obj\Debug\net8.0-windows\capaEntidad.pdb
+C:\Users\ronal\source\repos\Udemy_CS\capaEntidad\obj\Debug\net8.0-windows\ref\capaEntidad.dll

@@ -1,0 +1,155 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0-windows7.0": {
+      "capaDatos/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "capaEntidad": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/capaDatos.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/capaDatos.dll": {}
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WindowsForms"
+        ]
+      },
+      "capaEntidad/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/capaEntidad.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/capaEntidad.dll": {}
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WindowsForms"
+        ]
+      },
+      "capaNegocio/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "capaDatos": "1.0.0",
+          "capaEntidad": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/capaNegocio.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/capaNegocio.dll": {}
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WindowsForms"
+        ]
+      }
+    }
+  },
+  "libraries": {
+    "capaDatos/1.0.0": {
+      "type": "project",
+      "path": "../capaDatos/capaDatos.csproj",
+      "msbuildProject": "../capaDatos/capaDatos.csproj"
+    },
+    "capaEntidad/1.0.0": {
+      "type": "project",
+      "path": "../capaEntidad/capaEntidad.csproj",
+      "msbuildProject": "../capaEntidad/capaEntidad.csproj"
+    },
+    "capaNegocio/1.0.0": {
+      "type": "project",
+      "path": "../capaNegocio/capaNegocio.csproj",
+      "msbuildProject": "../capaNegocio/capaNegocio.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0-windows7.0": [
+      "capaEntidad >= 1.0.0",
+      "capaNegocio >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\ronal\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\ronal\\source\\repos\\Udemy_CS\\capaPresentacion\\capaPresentacion.vbproj",
+      "projectName": "capaPresentacion",
+      "projectPath": "C:\\Users\\ronal\\source\\repos\\Udemy_CS\\capaPresentacion\\capaPresentacion.vbproj",
+      "packagesPath": "C:\\Users\\ronal\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\ronal\\source\\repos\\Udemy_CS\\capaPresentacion\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\ronal\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0-windows"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "projectReferences": {
+            "C:\\Users\\ronal\\source\\repos\\Udemy_CS\\capaEntidad\\capaEntidad.csproj": {
+              "projectPath": "C:\\Users\\ronal\\source\\repos\\Udemy_CS\\capaEntidad\\capaEntidad.csproj"
+            },
+            "C:\\Users\\ronal\\source\\repos\\Udemy_CS\\capaNegocio\\capaNegocio.csproj": {
+              "projectPath": "C:\\Users\\ronal\\source\\repos\\Udemy_CS\\capaNegocio\\capaNegocio.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net8.0-windows7.0": {
+        "targetAlias": "net8.0-windows",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          },
+          "Microsoft.WindowsDesktop.App.WindowsForms": {
+            "privateAssets": "none"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}
